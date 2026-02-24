@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Project Tugas TKJ</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Segoe UI', sans-serif;
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+    color:white;
+}
+
+/* JUDUL */
+h1, h2{
+    text-align:center;
+    margin-bottom:20px;
+    color:#38bdf8;
+    letter-spacing:2px;
+}
+
+/* CARD */
+.section{
+    width:90%;
+    max-width:1100px;
+    margin:60px auto;
+    padding:40px;
+    background:rgba(255,255,255,0.05);
+    backdrop-filter:blur(10px);
+    border-radius:20px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.5);
+    animation:fadeUp 1s ease forwards;
+    opacity:0;
+    transform:translateY(40px);
+}
+
+@keyframes fadeUp{
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* CMD BOX */
+.cmd-box{
+    background:black;
+    color:#00ff00;
+    padding:25px;
+    border-radius:15px;
+    font-family:Consolas, monospace;
+    box-shadow:0 0 15px #00ff0044;
+}
+
+/* BUTTON */
+button{
+    background:linear-gradient(45deg,#38bdf8,#0ea5e9);
+    border:none;
+    padding:12px 25px;
+    border-radius:10px;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 20px #38bdf8;
+}
+
+/* TABLE */
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    color:black;
+    border-radius:15px;
+    overflow:hidden;
+}
+
+th{
+    background:#2563eb;
+    color:white;
+    padding:14px;
+}
+
+td{
+    padding:12px;
+    text-align:center;
+    border:1px solid #ddd;
+}
+
+tr:nth-child(even){
+    background:#f1f5f9;
+}
+
+tr:hover{
+    background:#dbeafe;
+    transition:0.3s;
+}
+
+/* LIST */
+ul{
+    margin-left:25px;
+    line-height:1.8;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .section{
+        padding:20px;
+    }
+
+    table{
+        font-size:12px;
+    }
+
+    th,td{
+        padding:8px;
+    }
+}
+</style>
+</head>
+
+<body>
+  <h2>Enden sulaeman</h2>
+  <h2>X Tjkt</h2>
+
+<!-- ================= CMD ================= -->
+<div class="section">
+<h1>SIMULASI TEKNIK INTRUSI CMD</h1>
+<p>> Sistem Keamanan Jaringan - Mode Edukasi</p>
+
+<div class="cmd-box">
+<p>> ping 192.168.1.1</p>
+<p>> Reply from 192.168.1.1: bytes=32 time=1ms TTL=64</p>
+<p>> ipconfig</p>
+<p>> IPv4 Address : 192.168.1.10</p>
+<p>> Checking port 80 ... OPEN</p>
+<p>> Checking port 443 ... OPEN</p>
+</div>
+
+<br><center>
+<button onclick="alert('Simulasi berhasil dijalankan!')">Jalankan Simulasi</button>
+</center>
+</div>
+<!-- ================= TABEL PROFESI ================= -->
+<div class="section">
+<h1>TABEL PROFESI BIDANG DIGITAL</h1>
+
+<table>
+<tr>
+<th>Jenis Profesi</th>
+<th>Deskripsi Singkat Profesi</th>
+<th>Contoh Pekerjaan</th>
+<th>Peluang Usaha</th>
+</tr>
+
+<tr><td>Konten Creator</td><td>Membuat dan membagikan konten digital yang menarik</td><td>YouTuber, TikToker, Podcaster</td><td>Monetisasi konten, endorsement, jasa pembuatan konten</td></tr>
+<tr><td>Desain Grafis</td><td>Mendesain visual untuk media cetak dan digital</td><td>Desainer logo, poster, feed Instagram</td><td>Jasa desain, agensi kreatif, freelance</td></tr>
+<tr><td>Desain UI/UX</td><td>Merancang tampilan dan pengalaman pengguna aplikasi</td><td>UI/UX Designer aplikasi</td><td>Jasa desain aplikasi, konsultan UX</td></tr>
+<tr><td>Pengembangan Software</td><td>Membuat dan memelihara perangkat lunak</td><td>Software Engineer</td><td>Pembuatan software custom, produk software</td></tr>
+<tr><td>Pengembangan Web</td><td>Membangun dan mengelola website</td><td>Web Developer</td><td>Jasa pembuatan website, web agency</td></tr>
+<tr><td>Pengembangan Aplikasi Mobile</td><td>Mengembangkan aplikasi untuk Android/iOS</td><td>Mobile App Developer</td><td>Jual aplikasi, jasa pembuatan aplikasi</td></tr>
+<tr><td>Pengembangan Game</td><td>Membuat dan mengembangkan permainan digital</td><td>Game Developer</td><td>Studio game, penjualan game</td></tr>
+<tr><td>Internet Marketer</td><td>Mempromosikan produk lewat internet</td><td>Digital Marketer</td><td>Jasa pemasaran digital, agensi online</td></tr>
+<tr><td>Analisis Basis Data</td><td>Mengelola dan menganalisis data</td><td>Database Analyst</td><td>Konsultan data, jasa pengolahan data</td></tr>
+<tr><td>Konsultan SEO</td><td>Mengoptimalkan website agar mudah ditemukan</td><td>SEO Specialist</td><td>Jasa SEO, pelatihan SEO</td></tr>
+<tr><td>Konsultan TI</td><td>Memberi solusi teknologi informasi</td><td>IT Consultant</td><td>Jasa konsultasi TI</td></tr>
+<tr><td>Konsultan Keamanan Jaringan</td><td>Menjaga keamanan sistem dan jaringan</td><td>Network Security Consultant</td><td>Audit keamanan, jasa proteksi jaringan</td></tr>
+<tr><td>Pebisnis E-commerce</td><td>Menjalankan usaha jual beli online</td><td>Pemilik toko online</td><td>Toko online, brand digital</td></tr>
+<tr><td>Proyek Start-up</td><td>Mengembangkan bisnis berbasis inovasi teknologi</td><td>Founder start-up</td><td>Perusahaan rintisan, investor venture</td></tr>
+</table>
+</div>
+
+
+
+<!-- ================= APLIKASI VIRTUAL ================= -->
+<div class="section">
+
+
+<h1>Aplikasi Virtual</h1>
+
+<h2>1. Oracle VM VirtualBox</h2>
+<ul>
+<li>Gratis & open source</li>
+<li>Cocok untuk pelajar / lab sekolah</li>
+<li>Bisa install Windows, Linux, dll</li>
+<li>Ringan dan mudah digunakan</li>
+</ul>
+
+<h2>2. VMware Workstation</h2>
+<ul>
+<li>Versi Player (gratis) & Pro (berbayar)</li>
+<li>Lebih stabil dan performa bagus</li>
+<li>Sering dipakai di dunia kerja IT</li>
+</ul>
+
+<h2>3. Microsoft Hyper-V</h2>
+<ul>
+<li>Fitur bawaan Windows Pro / Enterprise</li>
+<li>Cocok untuk server dan jaringan</li>
+<li>Tidak perlu install aplikasi tambahan</li>
+</ul>
+
+<h2>4. QEMU</h2>
+<ul>
+<li>Emulator dan virtualisasi</li>
+<li>Lebih sering dipakai untuk testing dan server</li>
+</ul>
+
+<h2>Fungsi Aplikasi Virtual</h2>
+<ul>
+<li>Install sistem operasi tanpa merusak OS utama</li>
+<li>Praktikum jaringan (setting IP, server, dll)</li>
+<li>Testing aplikasi</li>
+<li>Belajar Linux / Windows Server</li>
+</ul>
+
+</div>
+
+<!-- ================= Tabel voltase dan watt perangkat elwktronik ================= -->
+<div class="section">
+
+    <h2>Tabel Voltase dan Watt Perangkat Elektronik</h2>
+
+    <table border="1">
+        <tr>
+            <th>No</th>
+            <th>Nama Perangkat</th>
+            <th>Voltase (V)</th>
+            <th>Daya (Watt)</th>
+        </tr>
+
+        <tr><td>1</td><td>Lampu LED</td><td>220V</td><td>5-15 Watt</td></tr>
+        <tr><td>2</td><td>Televisi LED</td><td>220V</td><td>60-150 Watt</td></tr>
+        <tr><td>3</td><td>Kulkas</td><td>220V</td><td>100-300 Watt</td></tr>
+        <tr><td>4</td><td>Mesin Cuci</td><td>220V</td><td>300-500 Watt</td></tr>
+        <tr><td>5</td><td>Setrika</td><td>220V</td><td>300-600 Watt</td></tr>
+        <tr><td>6</td><td>Rice Cooker</td><td>220V</td><td>300-400 Watt</td></tr>
+        <tr><td>7</td><td>Kipas Angin</td><td>220V</td><td>40-100 Watt</td></tr>
+        <tr><td>8</td><td>AC (1 PK)</td><td>220V</td><td>750-1000 Watt</td></tr>
+        <tr><td>9</td><td>Laptop Charger</td><td>220V</td><td>45-90 Watt</td></tr>
+        <tr><td>10</td><td>Komputer PC</td><td>220V</td><td>300-600 Watt</td></tr>
+        <tr><td>11</td><td>Blender</td><td>220V</td><td>200-400 Watt</td></tr>
+        <tr><td>12</td><td>Microwave</td><td>220V</td><td>800-1500 Watt</td></tr>
+        <tr><td>13</td><td>Dispenser</td><td>220V</td><td>300-500 Watt</td></tr>
+        <tr><td>14</td><td>Hair Dryer</td><td>220V</td><td>400-1000 Watt</td></tr>
+        <tr><td>15</td><td>Pompa Air</td><td>220V</td><td>125-375 Watt</td></tr>
+        <tr><td>16</td><td>Speaker Aktif</td><td>220V</td><td>20-100 Watt</td></tr>
+        <tr><td>17</td><td>Printer</td><td>220V</td><td>300-500 Watt</td></tr>
+        <tr><td>18</td><td>Charger HP</td><td>220V</td><td>5-25 Watt</td></tr>
+        <tr><td>19</td><td>Oven Listrik</td><td>220V</td><td>800-2000 Watt</td></tr>
+        <tr><td>20</td><td>Proyektor</td><td>220V</td><td>200-400 Watt</td></tr>
+
+    </table>
+<!-- ================= pembuatan kelas ip address,subnetmask dan broadcast ================= -->
+<div class="section">
+
+    <h1>Pembuatan Kelas IP Address, Subnet Mask, dan Broadcast</h1>
+
+    <h2>1. Pengertian IP Address</h2>
+    <p>IP Address (Internet Protocol Address) adalah alamat yang digunakan untuk mengidentifikasi perangkat dalam jaringan komputer.</p>
+    <p>Contoh IPv4: 192.168.1.1</p>
+
+    <h2>2. Kelas IP Address</h2>
+
+    <h3>Kelas A</h3>
+    <ul>
+        <li>Range: 1.0.0.0 - 126.255.255.255</li>
+        <li>Subnet Mask Default: 255.0.0.0</li>
+        <li>CIDR: /8</li>
+        <li>Digunakan untuk jaringan besar</li>
+    </ul>
+
+    <h3>Kelas B</h3>
+    <ul>
+        <li>Range: 128.0.0.0 - 191.255.255.255</li>
+        <li>Subnet Mask Default: 255.255.0.0</li>
+        <li>CIDR: /16</li>
+        <li>Digunakan untuk jaringan menengah</li>
+    </ul>
+
+    <h3>Kelas C</h3>
+    <ul>
+        <li>Range: 192.0.0.0 - 223.255.255.255</li>
+        <li>Subnet Mask Default: 255.255.255.0</li>
+        <li>CIDR: /24</li>
+        <li>Digunakan untuk jaringan kecil</li>
+    </ul>
+
+    <h3>Kelas D</h3>
+    <ul>
+        <li>Range: 224.0.0.0 - 239.255.255.255</li>
+        <li>Digunakan untuk multicast</li>
+    </ul>
+
+    <h3>Kelas E</h3>
+    <ul>
+        <li>Range: 240.0.0.0 - 255.255.255.255</li>
+        <li>Digunakan untuk penelitian</li>
+    </ul>
+
+    <h2>3. Subnet Mask</h2>
+    <table border="1">
+        <tr>
+            <th>Kelas</th>
+            <th>Subnet Mask</th>
+            <th>CIDR</th>
+        </tr>
+        <tr>
+            <td>A</td>
+            <td>255.0.0.0</td>
+            <td>/8</td>
+        </tr>
+        <tr>
+            <td>B</td>
+            <td>255.255.0.0</td>
+            <td>/16</td>
+        </tr>
+        <tr>
+            <td>C</td>
+            <td>255.255.255.0</td>
+            <td>/24</td>
+        </tr>
+    </table>
+
+    <h2>4. Network, Host, dan Broadcast</h2>
+    <p>Contoh IP: 192.168.1.10/24</p>
+    <ul>
+        <li>Network Address: 192.168.1.0</li>
+        <li>Host Range: 192.168.1.1 - 192.168.1.254</li>
+        <li>Broadcast Address: 192.168.1.255</li>
+    </ul>
+
+    <h2>5. Contoh Perhitungan Subnetting</h2>
+    <p>IP: 192.168.10.0/26</p>
+    <ul>
+        <li>Jumlah Host: 2^6 - 2 = 62 Host</li>
+        <li>Subnet 1: 192.168.10.0 - 192.168.10.63</li>
+        <li>Subnet 2: 192.168.10.64 - 192.168.10.127</li>
+        <li>Subnet 3: 192.168.10.128 - 192.168.10.191</li>
+        <li>Subnet 4: 192.168
+  
+  
+  
+  
